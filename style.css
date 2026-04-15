@@ -1,0 +1,131 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  transition: background-color 0.15s ease-in-out;
+}
+
+.game-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem;
+  background: rgba(30, 41, 59, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 24px;
+  backdrop-filter: blur(16px);
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+  max-width: 90vw;
+  cursor: pointer;
+}
+
+h1.glow-text {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(to right, #3bf, #c1f);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 20px rgba(119, 114, 255, 0.3);
+}
+
+h2 {
+  font-weight: 300;
+  font-size: 1.25rem;
+  opacity: 0.8;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.highscore-display {
+  font-size: 1.1rem;
+  font-weight: 500;
+  background: rgba(0,0,0,0.3);
+  padding: 0.5rem 1.5rem;
+  border-radius: 2rem;
+  margin-bottom: 2rem;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.btn-container {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  cursor: default;
+}
+
+.row {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.btn {
+  height: 160px;
+  width: 160px;
+  border-radius: 32px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.1s cubic-bezier(0.4, 0, 0.2, 1);
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.2),
+              0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: inset 0 0 30px rgba(0, 0, 0, 0.4),
+              0 5px 10px rgba(0, 0, 0, 0.3);
+}
+
+.red {
+  background: linear-gradient(135deg, #ef4444, #991b1b);
+}
+
+.yellow {
+  background: linear-gradient(135deg, #eab308, #854d0e);
+}
+
+.green {
+  background: linear-gradient(135deg, #22c55e, #166534);
+}
+
+.purple {
+  background: linear-gradient(135deg, #a855f7, #581c87);
+}
+
+.flash {
+  background: white;
+  box-shadow: 0 0 40px white, inset 0 0 20px rgba(255,255,255,0.8);
+  transform: scale(1.05);
+}
+
+.userflash {
+  background: #a3e635;
+  box-shadow: 0 0 30px #a3e635;
+  transform: scale(0.95);
+}
+
+/* Extra small devices */
+@media (max-width: 480px) {
+  .btn {
+    height: 120px;
+    width: 120px;
+    border-radius: 24px;
+  }
+  h1.glow-text {
+    font-size: 2rem;
+  }
+}
